@@ -1,0 +1,31 @@
+export const menuItems = [
+  { label: "Home", href: "/", target: 0 },
+  { label: "Villas", href: "/rooms", target: 1 },
+  { label: "Packages", href: "/packages-ulaman", target: 2 },
+  { label: "Spa", href: "https://riversidespabyulaman.com/", target: 3, external: true },
+  { label: "Retreats", href: "/retreats", target: 4 },
+  { label: "Dine", href: "https://earthbyulaman.com", target: 5, external: true },
+  { label: "Experiences", href: "/activities", target: 6 },
+  { label: "Facilities", href: "/facilities", target: 7 },
+  { label: "Blog", href: "/blog", target: 8 },
+  { label: "Reviews", href: "/testimonials", target: 9 },
+  { label: "About", href: "/about", target: 10 },
+  { label: "Contact", href: "/contact", target: 11 },
+  { label: "The Map", href: "/ulaman-map", target: 12 },
+];
+
+export const navImages = [
+  { src: "/images/ulaman61.jpg", alt: "ulaman bali from drone" },
+  { src: "/images/ulaman12.jpg", alt: "ulaman bali bamboo hotel" },
+  { src: "/images/ulaman25.jpg", alt: "ulaman bali bamboo hotel 2" },
+  { src: "/images/ulaman29.jpg", alt: "riverside spa" },
+  { src: "/images/ulaman28.jpg", alt: "ulaman retreats" },
+  { src: "/images/ulaman60.jpg", alt: "earth by ulaman bali" },
+  { src: "/images/ulaman34.jpg", alt: "sound healing" },
+  { src: "/images/ulaman59.jpg", alt: "yoga shala" },
+  { src: "/images/ulaman58.jpg", alt: "bamboo architecture" },
+  { src: "/images/ulaman1.jpg", alt: "ulaman bali by drone" },
+  { src: "/images/ulaman57.jpg", alt: "ulaman bali entrance" },
+  { src: "/images/ulaman2.jpg", alt: "infinity pool at sunset" },
+  { src: "/images/ulaman11.jpg", alt: "sky bamboo villa" },
+];

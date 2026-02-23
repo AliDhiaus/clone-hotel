@@ -14,13 +14,233 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #f1f5f9;
+    --foreground: #343E35;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: --font-sans;
+}
+
+
+/* ===== FASTBOOKING WIDGET OVERRIDE ===== */
+/* Target: match https://ulamanbali.com exactly */
+
+/* Reset background semua container widget */
+.fb-widget,
+.widgets--wrapper,
+.fbw-calendar--container,
+.fbw-calendar--main,
+.fbw-calendar--config,
+.fbw-calendar--dates,
+.fbw-calendar--month-bloc,
+.fbw-calendar--month-table-container,
+.fwb-cal-bottom--group,
+.fbw-calendar--bottom,
+.fbw-calendar {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Table kalender — hapus background putih */
+.fbw-calendar--month {
+  background: transparent !important;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+/* Setiap cell hari */
+.fbw-calendar--day {
+  background: transparent !important;
+  border: none !important;
+  text-align: center;
+  padding: 4px 2px !important;
+  vertical-align: top;
+}
+
+/* Angka hari */
+.fbw-calendar--day .day--number {
+  color: #3e3b35 !important;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Hari unavailable */
+.fbw-calendar--day.unavailable_day .day--number {
+  color: #999 !important;
+}
+
+/* Harga hari available */
+.fbw-calendar--day .day--price {
+  color: #4a7c59 !important;
+  font-size: 0.6rem;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* Unavailable price (--) */
+.fbw-calendar--day .day--unavailable-price {
+  font-size: 0.6rem;
+  color: #aaa !important;
+  margin: 0;
+}
+
+/* Arrival / Departure label kecil di cell */
+.fbw-calendar--day .day--in,
+.fbw-calendar--day .day--out,
+.fbw-calendar--day .day--min-stay {
+  display: none; /* sembunyikan seperti aslinya */
+}
+
+/* Header hari (Mo Tu We...) */
+.fbw-calendar--weekdays {
+  color: #3e3b35 !important;
+  font-size: 0.75rem !important;
+  font-weight: 400 !important;
+  padding: 4px 2px !important;
+  text-align: center;
+  background: transparent !important;
+}
+
+/* Nama bulan */
+.fbw-calendar--month-name {
+  color: #b0a06c !important;
+  font-size: 0.85rem !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  text-align: center;
+  font-weight: 600 !important;
+  background: transparent !important;
+}
+
+/* Label Arrival Date / Departure Date besar */
+.fbw-calendar--label,
+.arrival--label,
+.departure--label {
+  color: #b0a06c !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.05em !important;
+  text-transform: capitalize !important;
+  background: transparent !important;
+}
+
+/* Value tanggal yang dipilih */
+.fbw-calendar--dates .value {
+  color: #3e3b35 !important;
+  font-size: 0.85rem;
+}
+
+/* Fieldset config (adults, promo) */
+.config-item {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Select adults */
+.config--adult select {
+  background: transparent !important;
+  border: 1px solid #b0a06c !important;
+  border-radius: 4px !important;
+  color: #3e3b35 !important;
+  padding: 6px 28px 6px 10px !important;
+  font-size: 0.85rem !important;
+  appearance: auto;
+}
+
+/* Input promo code */
+.config--promo input {
+  background: transparent !important;
+  border: 1px solid #c8c4b8 !important;
+  border-radius: 4px !important;
+  color: #3e3b35 !important;
+  padding: 6px 10px !important;
+  font-size: 0.85rem !important;
+  outline: none !important;
+}
+
+.config--promo input:focus {
+  border-color: #b0a06c !important;
+}
+
+/* Tombol navigasi bulan < > */
+.fbw-calendar--button {
+  background: transparent !important;
+  border: none !important;
+  cursor: pointer;
+  padding: 8px !important;
+}
+
+.fbw-calendar--button svg line {
+  stroke: #b0a06c !important;
+}
+
+/* Dot merah last-room */
+.fbw-calendar--day.last-room > p.day--number::before,
+.last-room > p::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #e05b4b;
+  margin-right: 2px;
+  vertical-align: middle;
+}
+
+/* Tombol BOOK */
+.fbw-calendar--action .next {
+  background-color: #b0a06c !important;
+  border-radius: 4px !important;
+  padding: 10px 28px !important;
+}
+
+.fbw-calendar--action .next--button {
+  color: #fff !important;
+  font-size: 0.85rem !important;
+  letter-spacing: 0.15em !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+.fbw-calendar--legend {
+  background: transparent !important;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.legend-txt {
+  color: #3e3b35 !important;
+  font-size: 0.75rem !important;
+}
+
+.legend-color--best {
+  background-color: #4a7c59 !important;
+}
+
+.legend-color--last {
+  background-color: #e05b4b !important;
+}
+
+.fbw-calendar--week td {
+  border: none !important;
+  background: transparent !important;
+}
+
+.fbw-calendar--day.selected,
+.fbw-calendar--day.in-range {
+  background-color: rgba(176, 160, 108, 0.15) !important;
+  border-radius: 4px;
+}
+
+.fbw-calendar--day.arrival-day,
+.fbw-calendar--day.departure-day {
+  background-color: rgba(176, 160, 108, 0.3) !important;
+  border-radius: 4px;
 }

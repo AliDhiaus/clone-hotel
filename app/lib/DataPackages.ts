@@ -1,0 +1,61 @@
+
+export const dataPackages = [
+  "/images/ulaman1.jpg",
+  "/images/ulaman2.jpg",
+  "/images/ulaman3.jpg",
+];
+
+export const dataPackagesSpesial = [
+  {
+    id: 0,
+    img: ["/images/ulaman25.jpg"],
+    title: "The Avatar Experience",
+    duration: "3 Days / 2 Nights",
+    description: "3 Days, 2 Nights in our Avatar Tree House Villa OR Floating Lake Villa.",
+    inclusions: [
+      '3D2N stay at Avatar Tree House or Floating Lake',
+      'Nature Trekking or Village Tour for Couple',
+      'Daily Breakfast',
+      'Usage of Bath Bar in Room',
+      'Ulaman Exclusive Gift Bag',
+      'Welcome Drink Upon Arrival',
+      'Courses Chef’s Special Selection Lunch or Dinner for Couple',
+      'Airport Pick Up',
+      'Daily Resort Activities',
+      'Free Minibar in Room',
+      'Ulaman Chocolate Dates',
+    ],
+    price: "IDR. 15.000.000++ / Package",
+    prePaymentNote: "Pre-payment is required to confirm the booking",
+    bookingPeriod: "Now – April 2026",
+    stayPeriod: "Now – Oct 2026",
+    email: "reservations@ulamanbali.com",
+  },
+  {
+    id: 1,
+    img: ["/images/ulaman26.jpg"],
+    title: "The Ultimate Honeymoon",
+    duration: "3 Days / 2 Nights",
+    description: "3 Days / 2 Nights in one of our Private Pool Villas",
+    inclusions: [
+      "3D2N stay at Jungle Garden Pool Villa",
+      "60-Minute Balinese Massage for Couple",
+      "Floating Breakfast in Pool Villa",
+      "Airport Pick-Up",
+      "Free Minibar in Room",
+      "Ulaman Exclusive Gift Bag",
+      "Welcome Drink Upon Arrival",
+      "Romantic Dinner with a Glass of Wine / Cocktail",
+      "Flower Bath",
+      "Honeymoon Bed Decoration & Welcome Cake",
+      "Daily Breakfast",
+      "Daily Resort Activities",
+      "Ulaman Chocolate Dates"
+    ],
+    price: "IDR 15,750,000++ / Package",
+    prePaymentNote: "Pre-payment is required to confirm the booking",
+    bookingPeriod: "Now – April 2026",
+    stayPeriod: "Now – Oct 2026",
+    email: "reservations@ulamanbali.com",
+  },
+];
